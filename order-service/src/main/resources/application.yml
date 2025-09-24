@@ -1,0 +1,7 @@
+server:
+  port: 8080
+
+downstreams:
+  inventory: http://inventory-service:8081
+  billing: http://billing-service:8082
+  notification: http://notification-service:8083
